@@ -1,0 +1,25 @@
+{
+  "name": "incidentdesk",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "overrides": {
+    "mongodb": "7.9.1"
+  },
+  "scripts": {
+    "dev:backend": "npm --workspace incidentdesk-api run dev",
+    "start:backend": "npm --workspace incidentdesk-api start",
+    "dev:frontend": "npm --workspace incidentdesk-web run dev",
+    "build:frontend": "npm --workspace incidentdesk-web run build",
+    "test:backend": "npm --workspace incidentdesk-api test",
+    "create-admin": "npm --workspace incidentdesk-api run create-admin",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
